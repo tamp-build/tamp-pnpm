@@ -93,7 +93,8 @@ jobs:
           node-version: '22'
 
       - name: Install pnpm 12
-        run: npm install --global pnpm@12
+        # Exact version, no lifecycle scripts (see ci.yml).
+        run: npm install --global --ignore-scripts pnpm@12.28.0
 
       # Tag is the source of truth for shipped versions. Strips the
       # leading "v" (so v0.1.0 → 0.1.0). PACKAGE_VERSION flows through
