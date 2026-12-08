@@ -16,7 +16,7 @@
 dotnet add package Tamp.Pnpm.V12
 ```
 
-Multi-targets net8 / net9 / net10. Verified against pnpm **12.16.1**. The package is named for the pnpm major, like `Tamp.Npm.V10` and `Tamp.Yarn.V4`: a pnpm 13 wrapper will be a new package, so a build pinned to 12 keeps working.
+Targets net10.0 and net11.0. Verified against pnpm **12.16.1**. The package is named for the pnpm major, like `Tamp.Npm.V10` and `Tamp.Yarn.V4`: a pnpm 13 wrapper will be a new package, so a build pinned to 12 keeps working.
 
 ## A CI pipeline
 
