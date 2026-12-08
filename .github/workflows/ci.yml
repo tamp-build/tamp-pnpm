@@ -55,8 +55,10 @@ jobs:
 
       - name: Install pnpm 12
         shell: bash
+        # An exact version, and no lifecycle scripts: pnpm's own install.js only swaps its bins for the
+        # native binary, and the package documents that blocked-script installs still work through Node.
         run: |
-          npm install --global pnpm@12
+          npm install --global --ignore-scripts pnpm@12.28.0
           pnpm --version
 
       - name: NuGet cache
