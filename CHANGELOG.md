@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-08 - regex match timeout
+
+### Security
+
+- **The exact-version check has a match timeout** (code-scanning #5). `PnpmSettingsBase` now matches with a 1-second timeout, so a pathological input ends in a `RegexMatchTimeoutException` instead of unbounded backtracking (Sonar S6444).
+
+- CI and release install pnpm pinned (`pnpm@12.28.0`) and with `--ignore-scripts` (code-scanning #1–#4). This hardens the repository's own workflows; the package is unaffected.
+
+### Changed
+
+- Built against Tamp 1.21.1 (was 1.21.0) and Microsoft.SourceLink.GitHub 11.0.101.
+
 ## [0.3.1] - 2026-12-08 - README target frameworks corrected
 
 ### Fixed
