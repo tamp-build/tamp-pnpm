@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-22 - YamlDotNet 18.1.2 (GHSA-r5w3-c3gf-w53h)
+
+### Security
+
+- **Depends on YamlDotNet 18.1.2** (was 18.1.0) ([#21](https://github.com/tamp-build/tamp-pnpm/issues/21)). YamlDotNet below 18.1.2 is affected by [GHSA-r5w3-c3gf-w53h](https://github.com/advisories/GHSA-r5w3-c3gf-w53h), a high-severity stack exhaustion through recursive node hashing. `Tamp.Pnpm.V12` passes that dependency on to its consumers, so take 0.3.3. NuGet audit began reporting the advisory on 2026-12-22, which turned restore into an `NU1903` error. No API changed.
+
 ## [0.3.2] - 2026-12-08 - regex match timeout
 
 ### Security
